@@ -1,4 +1,4 @@
-### Relation Operators
+### Relational Operators
 Used to compare numbers to determine relative order
 
 |Operators |Meaning |
