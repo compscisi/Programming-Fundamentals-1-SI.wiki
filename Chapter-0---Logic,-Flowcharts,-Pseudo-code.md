@@ -1,6 +1,8 @@
 ### Programming Logic
 Syntax - vocab used to write a program
+
 Semantics - meaning of an instruction when tokens are placed in a particular order
+
 Logic - specific order of instructions
 
 ### 3 types of programming errors:
