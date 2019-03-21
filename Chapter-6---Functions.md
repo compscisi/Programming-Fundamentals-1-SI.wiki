@@ -15,6 +15,9 @@
   - Parameters can also be passed by reference (denoted by “&”)
   - A reference variable is just like passing by value, except no copy is made. This means the original variable passed in is changed within the function.
 - Body: The actual function, the meat. Enclosed with { }.
+- To call a function, you include the name AND parameter list, even if that list is empty!
+  - ex: `toString();`
+
 
 ### Animation for Passing by Reference vs. Passing by Value
 ![Alt text](https://www.mathwarehouse.com/programming/images/pass-by-reference-vs-pass-by-value-animation.gif)
