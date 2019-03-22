@@ -11,7 +11,7 @@ Used to compare numbers to determine relative order
 |!= |Not equal to |
 
 ### The `if` Statement
-Allows statements to be conditionally executed or skipped over
+Allows statements to be conditionally executed or skipped over.
 Models the way we mentally evaluate situations:
 >“If it is raining, take an umbrella”
 
