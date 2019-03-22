@@ -3,7 +3,7 @@
 ### What is this?
 You can think of this as your general cheat sheet for Programming Fundamentals I. Everything put into this Wiki is written by programming students and is meant for your use! Feel free to use this as a cheat sheet on you homework, exams, or just general reference. 
 
-### How do I get involved?
+### Want to get involved?
 Any information written on the google doc ([link here](https://docs.google.com/document/d/1vVwnv0tIN9Rx2YPO_81ALz0QFfXUNGTX_EEsMgvUs5g/edit?usp=sharing)) will be put on this wiki. All information is written by students and approved by the SI leader. If you have information you would like to contribute to the wiki, add it in the google doc!
 
 ### Whether you are contributing, or just looking for information - welcome!
